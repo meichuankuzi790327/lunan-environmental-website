@@ -12,6 +12,19 @@ Key facts: custom engineering and manufacture; one-year equipment warranty; work
 - [Wet Electrostatic Precipitator (WESP)](https://lunanenvironmental.com/wet-electrostatic-precipitator/): fine particulate, acid mist and SO3 removal from saturated flue gas after scrubbers or FGD.
 - [Explosion-Proof Centrifugal Fan](https://lunanenvironmental.com/explosion-proof-centrifugal-fan/): fans for hazardous-area gas or dust duty, specified to the zone classification.
 
+- [Industrial Centrifugal Fans](https://lunanenvironmental.com/industrial-centrifugal-fans/): An industrial centrifugal fan uses a rotating impeller to raise gas pressure and move air or process gas through ductwork, collectors, scrubbers and stacks.
+- [Industrial Furnace Fans](https://lunanenvironmental.com/industrial-furnace-fans/): Industrial furnace fans supply combustion air, recirculate the furnace atmosphere and exhaust flue gas in heat-treatment, metallurgy, glass, ceramic and building-material furnaces.
+- [Industrial Dust Collectors](https://lunanenvironmental.com/industrial-dust-collectors/): An industrial dust collector removes particulate from process exhaust before discharge or recirculation.
+- [Regenerative Catalytic Oxidizers (RCO)](https://lunanenvironmental.com/regenerative-catalytic-oxidizer-rco/): A regenerative catalytic oxidizer (RCO) destroys volatile organic compounds over a catalyst bed at roughly 250–450 °C, with ceramic media recovering heat between cycles.
+- [Zeolite Rotor Concentrators with RTO](https://lunanenvironmental.com/zeolite-rotor-concentrator-rto/): A zeolite rotor concentrator adsorbs VOCs onto a slowly rotating honeycomb adsorbent wheel, turning a large-volume, low-concentration exhaust into a small, high-concentration stream that is destroyed in an RTO or catalytic oxidizer.
+- [Catalytic Oxidation Equipment](https://lunanenvironmental.com/catalytic-oxidation-equipment/): Catalytic oxidation equipment oxidises VOCs and odorous compounds over a metal or precious-metal catalyst at roughly 300–500 °C — well below direct thermal oxidation temperatures.
+- [Electric Furnace & Industrial Furnace High-Temperature Dust Collection](https://lunanenvironmental.com/electric-furnace-high-temperature-dust-collection/): High-temperature furnace dust collection captures fumes and particulate directly from electric arc, induction and other industrial furnaces.
+- [Boiler Induced Draft Fans](https://lunanenvironmental.com/boiler-induced-draft-fans/): A boiler induced draft (ID) fan maintains negative pressure through the boiler, economiser, air preheater, dust collector and downstream flue gas treatment, discharging to the stack.
+- [Cartridge Dust Collectors](https://lunanenvironmental.com/cartridge-dust-collectors/): A cartridge dust collector passes dust-laden air through pleated filter cartridges that are cleaned by short pulses of compressed air.
+- [Corrosion-Resistant Fans](https://lunanenvironmental.com/corrosion-resistant-fans/): Corrosion-resistant fans handle gas containing acids, alkalis, chlorides or solvents where carbon steel would fail.
+- [Dust Extraction Fans](https://lunanenvironmental.com/dust-extraction-fans/): A dust extraction fan provides the static pressure that pulls dust-laden air from capture hoods through ducting, baghouses, cartridge collectors or cyclones.
+- [Induced Draft Fans for Flue Gas Treatment](https://lunanenvironmental.com/induced-draft-fans-flue-gas-treatment/): Induced draft (ID) fans for flue gas treatment move exhaust from boilers, furnaces and kilns through collectors, scrubbers and ductwork to the stack under negative pressure.
+
 ## Selection guides
 
 - [Stainless Steel Centrifugal Fans](https://lunanenvironmental.com/stainless-steel-fans/): how stainless steel fans are specified for corrosive, wet or hot gas.
@@ -28,5 +41,6 @@ Key facts: custom engineering and manufacture; one-year equipment warranty; work
 
 ## Equipment catalog
 
+- [Equipment catalog — all product pages](https://lunanenvironmental.com/products/): pillar page linking every equipment category and product page.
 - [Home page and full catalog](https://lunanenvironmental.com/): 17 equipment categories — industrial fans (9), dust collection (4) and VOC treatment (4) — with technical details for each item.
 - [Sitemap](https://lunanenvironmental.com/sitemap.xml)
