@@ -243,4 +243,13 @@
       <image:loc>https://lunanenvironmental.com/images/induced-draft-fans-for-flue-gas-treatment.webp</image:loc>
     </image:image>
   </url>
+  <url>
+    <loc>https://lunanenvironmental.com/industrial-kiln-fans/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/assets/hd16-1800.webp</image:loc>
+    </image:image>
+  </url>
 </urlset>
