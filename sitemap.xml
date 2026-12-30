@@ -1,27 +1,129 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lunanenvironmental.com/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/hero-high-temperature-industrial-centrifugal-fan.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lunanenvironmental.com/stainless-steel-fans/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/assets/hd22-1800.webp</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://lunanenvironmental.com/high-temperature-induced-draft-fans/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/assets/hd20-1800.webp</image:loc>
+    </image:image>
   </url>
   <url>
-    <loc>https://lunanenvironmental.com/industrial-kiln-fans/</loc>
-    <lastmod>2026-12-28</lastmod>
+    <loc>https://lunanenvironmental.com/high-temperature-stainless-steel-fan/</loc>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/hero-high-temperature-industrial-centrifugal-fan.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/rto-regenerative-thermal-oxidizer/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/regenerative-thermal-oxidizers-rto.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/pulse-jet-baghouse-dust-collector/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/pulse-jet-baghouse-dust-collector.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/wet-electrostatic-precipitator/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/wet-electrostatic-precipitators-wesp.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/explosion-proof-centrifugal-fan/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/explosion-protected-fans.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/how-to-size-an-induced-draft-fan/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/hero-high-temperature-industrial-centrifugal-fan.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/stainless-steel-vs-coated-carbon-steel-fan/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/stainless-steel-centrifugal-fans.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/rto-vs-rco-vs-catalytic-oxidizer/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/zeolite-rotor-concentrators-with-rto.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/id/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/hero-high-temperature-industrial-centrifugal-fan.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/vi/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/hero-high-temperature-industrial-centrifugal-fan.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://lunanenvironmental.com/th/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <image:image>
+      <image:loc>https://lunanenvironmental.com/images/hero-high-temperature-industrial-centrifugal-fan.webp</image:loc>
+    </image:image>
   </url>
 </urlset>

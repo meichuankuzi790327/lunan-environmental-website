@@ -1,0 +1,32 @@
+# Lünan Environmental
+
+> Shandong Linyi Lünan Environmental Protection Technology Co., Ltd. (Lünan Environmental) is a manufacturer of custom industrial centrifugal fans, dust collection systems and VOC treatment equipment, based in Linyi, Shandong, China. The company designs and builds equipment to order for building materials, chemical, glass, metallurgy, rubber, power generation and light industry, and supplies export projects worldwide.
+
+Key facts: custom engineering and manufacture; one-year equipment warranty; workshop in Fuzhuang Industrial Park, Luozhuang District, Linyi, Shandong, China; contact +86 159 6390 8811, 727250264@qq.com; Chinese-language website at https://www.sdlnhbkj.com/.
+
+## Product pages
+
+- [High-Temperature Stainless Steel Fan (9-26-6.3C)](https://lunanenvironmental.com/high-temperature-stainless-steel-fan/): all-stainless high-pressure centrifugal fan, 10,000 m³/h at 3,500 Pa and 220 °C, 11 kW, about 1.5 × 1.1 × 1.4 m.
+- [Regenerative Thermal Oxidizer (RTO)](https://lunanenvironmental.com/rto-regenerative-thermal-oxidizer/): VOC and odor destruction at 760–850 °C with ceramic heat recovery up to 95%; two- and three-bed designs.
+- [Pulse-Jet Baghouse Dust Collector](https://lunanenvironmental.com/pulse-jet-baghouse-dust-collector/): fabric filter collectors for fine, dry dust, cleaned on-line by reverse pulse-jet.
+- [Wet Electrostatic Precipitator (WESP)](https://lunanenvironmental.com/wet-electrostatic-precipitator/): fine particulate, acid mist and SO3 removal from saturated flue gas after scrubbers or FGD.
+- [Explosion-Proof Centrifugal Fan](https://lunanenvironmental.com/explosion-proof-centrifugal-fan/): fans for hazardous-area gas or dust duty, specified to the zone classification.
+
+## Selection guides
+
+- [Stainless Steel Centrifugal Fans](https://lunanenvironmental.com/stainless-steel-fans/): how stainless steel fans are specified for corrosive, wet or hot gas.
+- [High-Temperature Induced Draft Fans](https://lunanenvironmental.com/high-temperature-induced-draft-fans/): ID fans for boiler, furnace and kiln exhaust.
+- [How to Size an Induced Draft Fan](https://lunanenvironmental.com/how-to-size-an-induced-draft-fan/): eight inputs that fix the duty point, with a worked example.
+- [Stainless Steel vs Coated Carbon Steel Fan](https://lunanenvironmental.com/stainless-steel-vs-coated-carbon-steel-fan/): when stainless steel is worth it and which grade to choose.
+- [RTO vs RCO vs Catalytic Oxidizer](https://lunanenvironmental.com/rto-vs-rco-vs-catalytic-oxidizer/): temperature, heat recovery and catalyst sensitivity compared.
+
+## Language versions
+
+- [Bahasa Indonesia](https://lunanenvironmental.com/id/): Indonesian overview of industrial centrifugal fans, dust collectors and VOC treatment equipment.
+- [Tiếng Việt](https://lunanenvironmental.com/vi/): Vietnamese overview of the same equipment range.
+- [ภาษาไทย](https://lunanenvironmental.com/th/): Thai overview of the same equipment range.
+
+## Equipment catalog
+
+- [Home page and full catalog](https://lunanenvironmental.com/): 17 equipment categories — industrial fans (9), dust collection (4) and VOC treatment (4) — with technical details for each item.
+- [Sitemap](https://lunanenvironmental.com/sitemap.xml)
